@@ -16,7 +16,7 @@ export default function Layout() {
                   <MaterialIcons
                     name="history"
                     size={32}
-                    color={"theme.colorGray"}
+                    color={theme.colorGray}
                   />
                 </Pressable>
               </Link>

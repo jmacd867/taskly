@@ -37,7 +37,7 @@ export function ShoppingListItem({
           text: "Cancel",
           style: "cancel",
         },
-      ]
+      ],
     );
   };
   return (

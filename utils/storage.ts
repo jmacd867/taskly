@@ -15,3 +15,9 @@ export async function saveToStorage(key: string, data: object) {
     await AsyncStorage.setItem(key, JSON.stringify(data));
   } catch {}
 }
+
+export async function deleteFromStorage(key: string) {
+  try {
+    await AsyncStorage.removeItem(key);
+  } catch {}
+}

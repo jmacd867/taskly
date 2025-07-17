@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Text, View, StyleSheet, FlatList } from "react-native";
+import { Text, View, StyleSheet, FlatList, Alert } from "react-native";
 import { countdownStorageKey, PersistedCountdownState } from ".";
 import { getFromStorage } from "../../utils/storage";
 import { format } from "date-fns";
@@ -18,6 +18,7 @@ export default function HistoryScreen() {
     };
     init();
   }, []);
+
   return (
     <FlatList
       style={styles.list}
